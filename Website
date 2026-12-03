@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0b0b">
+  <meta name="description" content="VIC DIGITAL STUDIO — creative design, professional documents and social media content for growing businesses.">
+  <title>VIC DIGITAL STUDIO | Creativity. Strategy. Growth.</title>
+  <style>
+    :root{--bg:#090909;--panel:#141414;--gold:#d8b45a;--gold2:#f0d58a;--text:#f6f3eb;--muted:#b7b1a4;--line:rgba(216,180,90,.22)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(9,9,9,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:17px 0}
+    .brand{font-weight:900;letter-spacing:1.4px;font-size:17px}.brand span{color:var(--gold)}
+    nav{display:flex;gap:22px;align-items:center;font-size:13px;color:var(--muted)}
+    nav a:hover{color:var(--gold2)}.menu{display:none}
+    .hero{padding:100px 0 86px;background:radial-gradient(ellipse at 78% 30%,rgba(216,180,90,.13),transparent 42%),linear-gradient(135deg,#090909,#111 60%,#090909)}
+    .eyebrow{color:var(--gold2);text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:bold}
+    h1{font-size:clamp(42px,7vw,76px);line-height:1.04;letter-spacing:-2px;margin:20px 0}
+    h1 span,.gold{color:var(--gold2)}.hero p{max-width:610px;color:var(--muted);font-size:17px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-block;padding:13px 21px;border-radius:4px;font-weight:bold;font-size:13px;letter-spacing:.3px}
+    .primary{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#111}
+    .secondary{border:1px solid var(--line);color:var(--gold2)}
+    section{padding:76px 0}.section-head{max-width:650px;margin-bottom:34px}
+    h2{font-size:clamp(28px,4vw,42px);line-height:1.15;margin:10px 0 13px}
+    .section-head p,.muted{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+    .card{background:linear-gradient(145deg,#171717,#101010);border:1px solid var(--line);border-radius:9px;padding:25px}
+    .icon{width:42px;height:42px;border:1px solid var(--line);border-radius:8px;display:grid;place-items:center;color:var(--gold2);font-size:20px}
+    .card h3{margin:17px 0 8px}.card p{color:var(--muted);font-size:14px}
+    .price{color:var(--gold2);font-weight:bold;font-size:20px;margin-top:15px}
+    .portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+    .sample{min-height:210px;border-radius:9px;border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;justify-content:space-between;background:radial-gradient(circle at 80% 15%,rgba(216,180,90,.22),transparent 40%),linear-gradient(145deg,#1b1b1b,#0d0d0d)}
+    .sample small{color:var(--gold2);letter-spacing:2px;text-transform:uppercase}.sample strong{font-size:23px;line-height:1.15}
+    .sample em{font-size:11px;color:var(--muted);font-style:normal}
+    .about{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+    .statement{border-left:2px solid var(--gold);padding:20px 25px;background:#121212;color:var(--muted)}
+    .contact{background:radial-gradient(ellipse at 50% 100%,rgba(216,180,90,.12),transparent 55%),#111;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center}
+    .contact p{max-width:600px;margin:0 auto;color:var(--muted)}
+    footer{padding:25px 0;color:var(--muted);font-size:12px}
+    .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){nav{display:none}.menu{display:block;color:var(--gold2)}.grid,.portfolio{grid-template-columns:1fr}.hero{padding:75px 0 65px}.about{grid-template-columns:1fr}section{padding:60px 0}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">VIC <span>DIGITAL STUDIO</span></a>
+    <nav><a href="#home">Home</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <a class="menu" href="#contact">LET'S TALK ↗</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="eyebrow">Creativity. Strategy. Growth.</div>
+      <h1>We turn ideas into<br><span>powerful designs.</span></h1>
+      <p>Creative digital services for individuals and growing businesses. From standout promotional graphics to professional documents and social media content, we help your ideas make an impact.</p>
+      <div class="actions">
+        <a class="btn primary" href="#services">EXPLORE OUR SERVICES</a>
+        <a class="btn secondary" href="#contact">START A PROJECT ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">What we do</div><h2>Simple services.<br><span class="gold">Professional results.</span></h2><p>Practical creative support to help you present yourself and your business with confidence.</p></div>
+      <div class="grid">
+        <article class="card"><div class="icon">✦</div><h3>Graphic Design</h3><p>Promotional posters, business adverts and social media graphics designed to catch attention.</p><div class="price">From KSh 200</div></article>
+        <article class="card"><div class="icon">▤</div><h3>CV & Documents</h3><p>Clean, professional CV layouts and document formatting to help you put your best foot forward.</p><div class="price">From KSh 300</div></article>
+        <article class="card"><div class="icon">◎</div><h3>Social Media Content</h3><p>Captions and content ideas that help small businesses communicate consistently online.</p><div class="price">From KSh 100</div></article>
+      </div>
+      <p class="muted" style="font-size:12px;margin-top:18px">Prices are starting rates and may vary depending on the project.</p>
+    </div>
+  </section>
+
+  <section id="portfolio" style="background:#0e0e0e">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Selected work</div><h2>Our creative <span class="gold">showcase.</span></h2><p>These are concept previews. We'll replace them with original client-ready samples as our portfolio grows.</p></div>
+      <div class="portfolio">
+        <div class="sample"><small>Concept 01 · Promotion</small><strong>MAKE YOUR<br>BRAND STAND OUT.</strong><em>Promotional poster concept</em></div>
+        <div class="sample"><small>Concept 02 · Career</small><strong>YOUR NEXT<br>CHAPTER STARTS HERE.</strong><em>Professional CV concept</em></div>
+        <div class="sample"><small>Concept 03 · Social</small><strong>SHOW UP.<br>CONNECT. GROW.</strong><em>Social media content concept</em></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div><div class="eyebrow">Who we are</div><h2>Small studio.<br><span class="gold">Big ideas.</span></h2><p class="muted">VIC DIGITAL STUDIO is a creative digital service brand focused on helping individuals and small businesses look professional online and offline.</p><p class="muted">Our approach is simple: listen carefully, create thoughtfully and deliver work that serves your goals.</p></div>
+      <div class="statement">“Good design is more than appearance. It helps people understand your value, trust your brand and take the next step.”</div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="eyebrow">Have a project in mind?</div><h2>Let's create something <span class="gold">great.</span></h2>
+      <p>Tell us what you need and we'll discuss the best way to bring your idea to life.</p>
+      <div class="actions" style="justify-content:center">
+        <!-- Replace the placeholder below with your WhatsApp number in international format, digits only. Example: 254750176120 -->
+        <a class="btn primary" href="https://wa.me/254750176120?text=Hello%20VIC%20DIGITAL%20STUDIO%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">CHAT WITH US ON WHATSAPP ↗</a>
+        <a class="btn secondary" href="#services">VIEW SERVICES</a>
+      </div>
+      <p style="font-size:11px;margin-top:18px;color:#8f887a">Contact VIC DIGITAL STUDIO directly on WhatsApp.</p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> VIC DIGITAL STUDIO</span><span>Creativity. Strategy. Growth.</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
